@@ -1,4 +1,4 @@
-Security Update v1.7
+Security Update v1.8
 Strong Antiban system
 Fixed All Android Device
 Improved performance
